@@ -3,7 +3,7 @@
 Halo One is a very compact and lightweight DIY PCVR headset.
 It can work with SteamVR, so you can play games like Half Life Alyx.
 Unlike other diy VR projects, i created launcher that installs every needed thing on your pc,
-so you dont need to worry about complicated software setup. Headset uses RPI Pico 2 microcontroller,
+so you dont need to worry about complicated software setup. Headset uses RPI Pico microcontroller,
 and LSM6DS3 IMU board, it should provide fine 3DoF tracking. I am planning to make this headset 6DoF using 
 PS3 Move cameras, but for now its 3DoF (if you decide to build it now, you will can upgrade it later to 6DoF without reprinting parts). Headset is pretty lightweight, around 150g without head strap.
 Headset is designed for ipd 58, and it does not have ipd regulation yet.
@@ -28,13 +28,13 @@ out of the box, and you will need to modify code yourself.
 > Currently the launcher works best on arch based linux distros(but it should work on Windows and non-arch based distros).
 > 
 > To configure the microcontroller board:
-> 1. Download the `Pico2_Firmware` folder from this repository.
+> 1. Download the `Pico_Firmware` folder from this repository.
 > 2. Install the latest version of **Arduino IDE**.
 > 3. Open Arduino IDE, go to **Boards Manager**, and install the **"Raspberry Pi Pico/RP2040/RP2350"** board package by Earle F. Philhower, III.
 > 4. Go to **Library Manager**, search for **FastIMU** by LiquidCGS, and install it.
-> 5. **Important (Entering Bootloader Mode):** Press and hold the physical **BOOTSEL** button on your Raspberry Pi Pico 2, and while holding it, plug the Pico 2 into your computer via USB. Then release the button.
-> 6. Open the `Pico2_Firmware.ino` file in Arduino IDE (**File >> Open** or `CTRL+O`).
-> 7. Select **Raspberry Pi Pico 2** as your target board in the top-left menu (or via Tools -> Board).
+> 5. **Important (Entering Bootloader Mode):** Press and hold the physical **BOOTSEL** button on your Raspberry Pi Pico, and while holding it, plug the Pico 2 into your computer via USB. Then release the button.
+> 6. Open the `Pico_Firmware.ino` file in Arduino IDE (**File >> Open** or `CTRL+O`).
+> 7. Select **Raspberry Pi Pico** as your target board in the top-left menu (or via Tools -> Board).
 > 8. Click the **Upload** button. Everything should compile and flash successfully!
 
 > [!TIP]
@@ -48,7 +48,7 @@ out of the box, and you will need to modify code yourself.
 
 | Part                                 | Quantity | Price per 1 item  |
 | ------------------------------------ | -------- | ----------------- |
-| RPI Pico 2                           |    1     | ~$8               |
+| RPI Pico                            |    1     | ~$8               |
 | LSM6DS3 board                        |    1     | ~$2.50            |
 | Fresnel lenses d40mm fl28mm          |    2     | ~$1.30            |             
 | 1600x1600 LCD 2.1" with driver board |    2     | ~$200             |
