@@ -61,7 +61,7 @@ out of the box, and you will need to modify code yourself.
 
 ## Pinout of electronic parts
 
-<img src="Images/Halo One - pinout.png" width="300" alt="Halo One Headset">
+<img src="Images/Halo One - pinout.png" width="600" alt="Halo One Headset">
 
 
 
