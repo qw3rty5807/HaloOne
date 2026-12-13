@@ -57,7 +57,7 @@ out of the box, and you will need to modify code yourself.
 | 3D printed parts                     |    all   |   N/A             |
 | Double-sided tape                    |    1     | ~$2               |
 | Stock Quest 2 head strap             |    1     | ~$8               |
-### Total: ~$224.60   
+### Total: ~$228.60   
 
 ## Pinout of electronic parts
 
