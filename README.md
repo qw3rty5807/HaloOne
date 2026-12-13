@@ -59,6 +59,10 @@ out of the box, and you will need to modify code yourself.
 | Stock Quest 2 head strap             |    1     | ~$8               |
 ### Total: ~$224.60   
 
+## Pinout of electronic parts
+
+<img src="Images/Halo One - pinout.png" width="300" alt="Halo One Headset">
+
 
 
 ## Some images
