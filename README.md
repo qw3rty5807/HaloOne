@@ -3,7 +3,7 @@
 Halo One is a very compact and lightweight DIY PCVR headset.
 It can work with SteamVR, so you can play games like Half Life Alyx.
 Unlike other diy VR projects, i created launcher that installs every needed thing on your pc,
-so you dont need to worry about complicated software setup. Headset uses RPI Pico microcontroller,
+so you dont need to worry about complicated software setup. Headset uses RPI Pico microcontroller,GY-273 magnetometr
 and LSM6DS3 IMU board, it should provide fine 3DoF tracking. I am planning to make this headset 6DoF using 
 PS3 Move cameras, but for now its 3DoF (if you decide to build it now, you will can upgrade it later to 6DoF without reprinting parts). Headset is pretty lightweight, around 150g without head strap.
 Headset is designed for ipd 58, and it does not have ipd regulation yet.
@@ -12,7 +12,7 @@ Halo One has halo strap, so it will be comfortable, i think.
 ### Key features:
 - Dual 1600x1600 90hz lcd panels, 1078 PPI
 - Easy and straight forward software configuration
-- Stable 3DoF tracking using LSM6DS3 IMU board
+- Stable 3DoF tracking using LSM6DS3 IMU board and GY-273 magnetometr
 - Comfortable halo strap
 - ~150g without head strap, ~225g with head strap.
 
@@ -48,8 +48,9 @@ out of the box, and you will need to modify code yourself.
 
 | Part                                 | Quantity | Price per 1 item  |
 | ------------------------------------ | -------- | ----------------- |
-| RPI Pico                            |    1     | ~$8               |
+| RPI Pico                             |    1     | ~$8               |
 | LSM6DS3 board                        |    1     | ~$2.50            |
+| GY-273 QMC5883L magnetometr          |    1     | ~$4               |
 | Fresnel lenses d40mm fl28mm          |    2     | ~$1.30            |             
 | 1600x1600 LCD 2.1" with driver board |    2     | ~$200             |
 | M2 self tapping screw, 6mm long      |    25    | ~$1.50            |
