@@ -32,7 +32,7 @@ out of the box, and you will need to modify code yourself.
 > 2. Install the latest version of **Arduino IDE**.
 > 3. Open Arduino IDE, go to **Boards Manager**, and install the **"Raspberry Pi Pico/RP2040/RP2350"** board package by Earle F. Philhower, III.
 > 4. Go to **Library Manager**, search for **FastIMU** by LiquidCGS, and install it.
-> 5. **Important (Entering Bootloader Mode):** Press and hold the physical **BOOTSEL** button on your Raspberry Pi Pico, and while holding it, plug the Pico 2 into your computer via USB. Then release the button.
+> 5. **Important (Entering Bootloader Mode):** Press and hold the physical **BOOTSEL** button on your Raspberry Pi Pico, and while holding it, plug the Pico into your computer via USB. Then release the button.
 > 6. Open the `Pico_Firmware.ino` file in Arduino IDE (**File >> Open** or `CTRL+O`).
 > 7. Select **Raspberry Pi Pico** as your target board in the top-left menu (or via Tools -> Board).
 > 8. Click the **Upload** button. Everything should compile and flash successfully!
